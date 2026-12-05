@@ -1,7 +1,7 @@
 # Statistics 363: Reliance and Sufficiency of the Transformer’s Sublayers on Synthetic Language Tasks
 #### Hayden Sterling
 
-This is a final project for Statistics 363: Deep Learning at Northwestern University. It explores the Transformer architecture's reliance on both its sublayers (attention and the MLP) and the sufficiency of each individual sublayer to solve tasks in isolation.
+This is a final project for Statistics 363: Deep Learning at Northwestern University. It explores the Transformer architecture's reliance on both its sublayers (attention and the MLP) and the sufficiency of each individual sublayer to solve tasks in isolation. This README explains the respository's structure and how to reproduce the analysis in full. 
 
 Repository Structure: 
 - `\notebooks` contains the following three notebooks:
@@ -11,7 +11,11 @@ Repository Structure:
 - `\scripts` includes the `model.py` script the functions used to build the model.
 - `\report` contains the final report PDF and the presentation PDF.
 - `requirements.txt` contains the exact packages and their versions used while building this project.
-- `README.md` is the file containing this repository description. 
+- `README.md` is the file containing this repository description.
+
+Each of the three notebooks contains short explanations of each code cell. 
+
+The output files created by `experiments.ipynb` are `exp_full_models.csv`, `exp1_predictions.npz`, `exp2_models.csv` and `exp2_mlp_mean.csv`. 
 
 To reproduce the full analysis from this project: 
 
@@ -19,4 +23,4 @@ To reproduce the full analysis from this project:
 2. Ensure that the following packages are installed to your environment: `pandas`, `numpy`, `torch`, and `matplotlib`. Exact package versions are in `requirements.txt`. 
 3. Tun each of the three notebooks in this order: (1) `data_generation.ipynb`, (2) `model_and_depth_tuning.ipynb`, and (3) `experiments.ipynb`. This will reproduce every single plot and table in the report and presentation.
 
-A fixed seed is used for all code, although exact numerical results may vary across machines. 
+A fixed seed is used for all code, although exact numerical results may vary across machines. This project was built using an Apple M3 CPU, and the total runtime was ~2.5 hours. This could be greatly accelerated using a GPU, and the code opts to use a GPU if available. 
