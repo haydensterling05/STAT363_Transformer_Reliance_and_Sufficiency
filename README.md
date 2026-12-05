@@ -13,4 +13,10 @@ Repository Structure:
 - `requirements.txt` contains the exact packages and their versions used while building this project.
 - `README.md` is the file containing this repository description. 
 
-To reproduce the full analysis from this project, clone the repo, and place the `model.py` file in the same directory as the three notebooks. Ensure that the following packages are installed to your environment: Then, run each of the three notebooks in this order: (1) `data_generation.ipynb`, (2) `model_and_depth_tuning.ipynb`, and (3) `experiments.ipynb`. This will reproduce every single plot and table in the report and presentation. A fixed seed is used for all code, although exact numerical results may vary across machines. 
+To reproduce the full analysis from this project: 
+
+1. Clone the repo and place the `model.py` file in the same directory as the three notebooks.
+2. Ensure that the following packages are installed to your environment: `pandas`, `numpy`, `torch`, and `matplotlib`. Exact package versions are in `requirements.txt`. 
+3. Tun each of the three notebooks in this order: (1) `data_generation.ipynb`, (2) `model_and_depth_tuning.ipynb`, and (3) `experiments.ipynb`. This will reproduce every single plot and table in the report and presentation.
+
+A fixed seed is used for all code, although exact numerical results may vary across machines. 
