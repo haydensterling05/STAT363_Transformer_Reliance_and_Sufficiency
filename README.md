@@ -11,7 +11,7 @@ Repository Structure:
      - `model_and_depth_tuning.ipynb`: this contains the initial model runs and the depth hyperparameter tuning runs, showing why 2 transformer layers were selected for the final model. 
      - `experiments.ipynb`: this is the main notebook used to run the experiments, drawing on the functions from `model.py` to run both experiments and produce the evaluation plots.
 - `\report` contains the final report PDF and the presentation PDF.
-- `\scripts` includes the `model.py` script the functions used to build the model.
+- `\scripts` includes the `model.py` script the functions used to build and evaluate the model.
 - `README.md` is the file containing this repository description.
 - `requirements.txt` contains the exact packages and their versions used while building this project.
 
