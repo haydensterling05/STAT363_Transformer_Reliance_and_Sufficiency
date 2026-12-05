@@ -1,6 +1,16 @@
-# STAT363_Transformer_Reliance_and_Sufficiency
+# Statistics 363: Reliance and Sufficiency of the Transformer’s Sublayers on Synthetic Language Tasks
+#### Hayden Sterling
 
-This is a final project for Statistics 363: Deep Learning at Northwestern University. It explores the Transformer architecture's reliance on both its sublayers and the sufficiency of each individual sublayer to solve tasks in isolation.
+This is a final project for Statistics 363: Deep Learning at Northwestern University. It explores the Transformer architecture's reliance on both its sublayers (attention and the MLP) and the sufficiency of each individual sublayer to solve tasks in isolation.
 
-A guide to this repository: 
-- 
+Repository Structure: 
+- `\notebooks` contains the following three notebooks:
+     - `data_generation.ipynb`: this contains the code used to generate the SV and QA task datasets. 
+     - `model_and_depth_tuning.ipynb`: this contains the initial model runs and the depth hyperparameter tuning runs, showing why 2 transformer layers were selected for the final model. 
+     - `experiments.ipynb`: this is the main notebook used to run the experiments, drawing on the functions from `model.py` to run both experiments and produce the evaluation plots. 
+- `\scripts` includes the `model.py` script the functions used to build the model.
+- `\report` contains the final report PDF and the presentation PDF.
+- `requirements.txt` contains the exact packages and their versions used while building this project.
+- `README.md` is the file containing this repository description. 
+
+To reproduce the full analysis from this project, clone the repo, and place the `model.py` file in the same directory as the three notebooks. Ensure that the following packages are installed to your environment: Then, run each of the three notebooks in this order: (1) `data_generation.ipynb`, (2) `model_and_depth_tuning.ipynb`, and (3) `experiments.ipynb`. This will reproduce every single plot and table in the report and presentation. A fixed seed is used for all code, although exact numerical results may vary across machines. 
