@@ -19,7 +19,7 @@ Each of the three notebooks contains short explanations of each code cell.
 
 The output files created by `experiments.ipynb` are `exp_full_models.csv`, `exp1_predictions.npz`, `exp2_models.csv` and `exp2_mlp_mean.csv`. 
 
-**To reproduce the full analysis from this project: **
+**To reproduce the full analysis from this project:**
 
 1. Clone the repo and place the `model.py` file in the same directory as the three notebooks.
 2. Ensure that the following packages are installed to your environment: `pandas`, `numpy`, `torch`, and `matplotlib`. Exact package versions are in `requirements.txt`. 
