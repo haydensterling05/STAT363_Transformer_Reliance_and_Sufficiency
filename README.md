@@ -4,7 +4,7 @@
 This is a final project for Statistics 363: Deep Learning at Northwestern University. It explores the Transformer architecture's reliance on both its sublayers (attention and the MLP) and the sufficiency of each individual sublayer to solve tasks in isolation. This README explains the respository's structure and how to reproduce the analysis in full. 
 
 Repository Structure: 
-- `\notebooks` contains the following three notebooks:
+- `\notebooks` contains the following three notebooks in .ipynb and .html form:
      - `data_generation.ipynb`: this contains the code used to generate the SV and QA task datasets. 
      - `model_and_depth_tuning.ipynb`: this contains the initial model runs and the depth hyperparameter tuning runs, showing why 2 transformer layers were selected for the final model. 
      - `experiments.ipynb`: this is the main notebook used to run the experiments, drawing on the functions from `model.py` to run both experiments and produce the evaluation plots. 
