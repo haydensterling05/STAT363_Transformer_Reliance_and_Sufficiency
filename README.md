@@ -9,11 +9,11 @@ Repository Structure:
 - `\notebooks` contains the following three notebooks in .ipynb and .html form:
      - `data_generation.ipynb`: this contains the code used to generate the SV and QA task datasets. 
      - `model_and_depth_tuning.ipynb`: this contains the initial model runs and the depth hyperparameter tuning runs, showing why 2 transformer layers were selected for the final model. 
-     - `experiments.ipynb`: this is the main notebook used to run the experiments, drawing on the functions from `model.py` to run both experiments and produce the evaluation plots. 
-- `\scripts` includes the `model.py` script the functions used to build the model.
+     - `experiments.ipynb`: this is the main notebook used to run the experiments, drawing on the functions from `model.py` to run both experiments and produce the evaluation plots.
 - `\report` contains the final report PDF and the presentation PDF.
-- `requirements.txt` contains the exact packages and their versions used while building this project.
+- `\scripts` includes the `model.py` script the functions used to build the model.
 - `README.md` is the file containing this repository description.
+- `requirements.txt` contains the exact packages and their versions used while building this project.
 
 Each of the three notebooks contains short explanations of each code cell. 
 
