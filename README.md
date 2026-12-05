@@ -1,7 +1,9 @@
 # Statistics 363: Reliance and Sufficiency of the Transformer’s Sublayers on Synthetic Language Tasks
 #### Hayden Sterling
 
-This is a final project for Statistics 363: Deep Learning at Northwestern University. It explores the Transformer architecture's reliance on both its sublayers (attention and the MLP) and the sufficiency of each individual sublayer to solve tasks in isolation. This README explains the respository's structure and how to reproduce the analysis in full. 
+This is a final project for Statistics 363: Deep Learning at Northwestern University. It explores the Transformer architecture's reliance on both its sublayers (attention and the MLP) and the sufficiency of each individual sublayer to solve tasks in isolation. This README explains the respository's structure and how to reproduce the analysis in full.
+
+A full description of the project's objective, data, methodology, experiments, results, and conclusions can be found in the report PDF under `/report`. 
 
 Repository Structure: 
 - `\notebooks` contains the following three notebooks in .ipynb and .html form:
